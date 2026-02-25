@@ -1,0 +1,36 @@
+export const ROLES = {
+  ADMIN: "ADMIN",
+  PROFESSIONAL: "PROFESSIONAL",
+  USER: "USER",
+  SUPPORT: "SUPPORT",
+};
+
+export const REQUEST_STATUS = {
+  PENDING: "PENDING",
+  ACCEPTED: "ACCEPTED",
+  REJECTED: "REJECTED",
+  COMPLETED: "COMPLETED",
+};
+
+export const TICKET_STATUS = {
+  OPEN: "OPEN",
+  IN_PROGRESS: "IN_PROGRESS",
+  RESOLVED: "RESOLVED",
+};
+
+export const PROFESSIONAL_STATUS = {
+  PENDING: "PENDING",
+  APPROVED: "APPROVED",
+  BLOCKED: "BLOCKED",
+};
+
+export const USER_STATUS = {
+  ACTIVE: "ACTIVE",
+  BLOCKED: "BLOCKED",
+};
+
+export const PRIORITY = {
+  LOW: "LOW",
+  MEDIUM: "MEDIUM",
+  HIGH: "HIGH",
+};
